@@ -1,0 +1,34 @@
+Política de Privacidade – FleetSnap
+Última atualização: 12 de agosto de 2025
+
+1. Coleta de Dados
+A extensão FleetSnap não coleta, armazena ou transmite dados pessoais de forma permanente para nossos servidores.
+O acesso às páginas da Uber (supplier.uber.com, onboarding.uber.com, magic.veriff.me) é usado exclusivamente para:
+- Automatizar o envio de documentos e imagens.
+- Ajustar configurações de compatibilidade (User-Agent).
+- Facilitar ações como copiar links de verificação.
+
+2. Uso de Dados
+Os dados acessados localmente pela extensão têm como único propósito:
+- Executar a automação solicitada pelo usuário.
+- Manter sessão autenticada localmente via Supabase para validação de permissões.
+
+Nenhum dado é vendido, compartilhado ou utilizado para fins não relacionados ao funcionamento da extensão.
+
+3. Compartilhamento de Dados
+Não compartilhamos dados com terceiros, exceto quando estritamente necessário para o funcionamento da extensão (ex.: Supabase para autenticação e funções de backend).
+Esses serviços cumprem regulamentações de proteção de dados e segurança.
+
+4. Armazenamento
+As informações são armazenadas apenas:
+- Na memória temporária do navegador.
+- No armazenamento local da extensão (chrome.storage.local) para configurações e sessão.
+
+Não há armazenamento permanente fora do dispositivo do usuário.
+
+5. Segurança
+A extensão usa HTTPS e tokens temporários para comunicação com o backend, protegendo dados em trânsito contra interceptação.
+
+6. Contato
+Se tiver dúvidas sobre esta Política de Privacidade, entre em contato:
+📧 Email: luber2k@gmail.com
